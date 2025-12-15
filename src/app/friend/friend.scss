@@ -1,0 +1,12 @@
+a {
+  text-decoration: none;
+  color: var(--app-primary-clr);
+  border: 1px solid var(--app-brand-primary-clr);
+  padding: 0.5rem 0.75rem;
+  border-radius: 25px;
+  font-weight: bold;
+
+  &:hover {
+    background-color: var(--app-brand-primary-clr);
+  }
+}

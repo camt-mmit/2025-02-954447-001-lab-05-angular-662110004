@@ -1,1 +1,130 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global styles and header/button layout to match design */
+:root {
+  font-family: sans-serif;
+  font-size: 16px;
+  --primary: #0b5fff;
+  --primary-contrast: #ffffff;
+  --app-surface-clr: light-dark(#f9f9f9, #1e1e1e);
+  --app-on-surface-clr: light-dark(#1e1e1e, #f9f9f9);
+}
+
+table {
+  border-collapse: collapse;
+
+
+  th {
+    background-color: var(--app-brand-primary-clr);
+    padding: 0.75rem 1rem;
+  }
+
+  td {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--app-brand-primary-clr);
+    a {
+      margin-right: 10px;
+    }
+  }
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 0.35rem 1rem;
+  align-items: start;
+}
+
+dt {
+  font-weight: 800;
+  padding-top: 0.25rem;
+}
+
+dd {
+  margin: 0;
+  padding: 0.25rem 0 0.25rem 0;
+  color: var(--app-on-surface-clr);
+  position: relative;
+}
+
+dd::before {
+  content: '::';
+  color: var(--app-brand-primary-clr);
+  font-weight: 800;
+  display: inline-block;
+  width: 1.1rem;
+  margin-right: 0.5rem;
+}
+
+.status dd code {
+  font-family: monospace;
+}
+/* Global styles and header/button layout to match design */
+:root {
+  font-family: sans-serif;
+  font-size: 16px;
+  --app-surface-clr: light-dark(#f9f9f9, #1e1e1e);
+  --app-on-surface-clr: light-dark(#1e1e1e, #f9f9f9);
+
+  --app-brand-primary-clr: #6e1e51;
+  --app-primay-clr: light-dark(
+    var(
+      var(--app-brand-primary-clr),
+      color-mix(in srgb, var(var(--app-brand-primary-clr), #f9f9f9 25%))
+    )
+  );
+  color-scheme: light dark;
+  color: var(--app-on-surface-clr);
+  background-color: var(--app-surface-clr);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--app-surface-clr);
+}
+
+header {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.angular-logo {
+  max-width: 15rem;
+  height: auto;
+  display: block;
+}
+.angular-logo {
+  max-width: 20rem;
+  height: auto;
+  display: block;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+ul.nav-bar {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  li {
+    display: inline;
+    margin-right: 0.5rem;
+    list-style: none;
+    font-size: 1.5rem;
+  }
+}

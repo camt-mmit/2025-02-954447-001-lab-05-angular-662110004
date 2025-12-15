@@ -1,0 +1,16 @@
+a {
+  text-decoration: none;
+  border: 1px solid var(--app-brand-primary-clr);
+  border-radius: 4px;
+  padding: 0.25rem 0.5rem;
+  background-color: transparent;
+}
+a.-st-active {
+  background-color: var(--app-brand-primary-clr);
+}
+
+ul {
+  li {
+    margin-bottom: 0.5rem;
+  }
+}
